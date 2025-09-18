@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simple Demo Site</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">DemoSite</h1>
+      <nav class="nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container">
+        <h2>Welcome to your GitHub Pages demo</h2>
+        <p>Simple one-page site built with separate HTML and CSS files. Copy these files to your repository and enable GitHub Pages.</p>
+        <a class="btn" href="#about">Know more</a>
+      </div>
+    </section>
+
+    <section id="about" class="features container">
+      <div class="card">
+        <h3>Lightweight</h3>
+        <p>Only HTML + CSS — fast and easy to host on GitHub Pages.</p>
+      </div>
+      <div class="card">
+        <h3>Responsive</h3>
+        <p>Makes a clean layout on phone and desktop.</p>
+      </div>
+      <div class="card">
+        <h3>Easy to edit</h3>
+        <p>Change text, colors, or add images — no build tools required.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="contact container">
+      <h3>Contact</h3>
+      <p>Email: example@demo.com</p>
+      <form class="contact-form" onsubmit="event.preventDefault(); alert('Form not connected in demo');">
+        <input type="text" placeholder="Your name" required />
+        <input type="email" placeholder="Your email" required />
+        <textarea placeholder="Message" rows="4" required></textarea>
+        <button class="btn" type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> DemoSite</p>
+    </div>
+  </footer>
+
+  <script>
+    // small script to set year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
